@@ -1,0 +1,101 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Physical AI & Humanoid Robotics book theme */
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #1a73e8; /* Google blue for robotics/tech feel */
+  --ifm-color-primary-dark: #1557b0;
+  --ifm-color-primary-darker: #134da3;
+  --ifm-color-primary-darkest: #0f3d85;
+  --ifm-color-primary-light: #4285f4;
+  --ifm-color-primary-lighter: #5a95f5;
+  --ifm-color-primary-lightest: #84ace9;
+  --ifm-code-font-size: 90%;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.15);
+  --ifm-font-size-base: 17px; /* Slightly larger for better readability */
+  --ifm-line-height-base: 1.7; /* Better line spacing for learning content */
+  --ifm-paragraph-margin-bottom: 1.2rem;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #4285f4;
+  --ifm-color-primary-dark: #2a75f3;
+  --ifm-color-primary-darker: #1a68f3;
+  --ifm-color-primary-darkest: #0d52d1;
+  --ifm-color-primary-light: #5a95f5;
+  --ifm-color-primary-lighter: #73a6f7;
+  --ifm-color-primary-lightest: #a5c6ff;
+  --docusaurus-highlighted-code-line-bg: rgba(66, 133, 244, 0.2);
+}
+
+/* Enhanced typography for educational content */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  font-weight: 600;
+}
+
+/* Code block styling for ROS/robotics code */
+.code-block {
+  border-left: 4px solid var(--ifm-color-primary);
+  margin: 1rem 0;
+}
+
+/* Tutorial-specific styling */
+.tutorial-step {
+  background-color: #f8f9fa;
+  border-left: 4px solid #1a73e8;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+[data-theme='dark'] .tutorial-step {
+  background-color: #2a2a2a;
+}
+
+/* Visual aid container styling */
+.visual-aid-container {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+[data-theme='dark'] .visual-aid-container {
+  border-color: #444;
+  background-color: #2a2a2a;
+}
+
+/* Navigation enhancement */
+.navbar-sidebar .menu__list-item .menu__link--active {
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+/* Blockquote styling for important notes */
+.markdown blockquote {
+  border-left: 4px solid #ff6d01;
+  background-color: rgba(255, 109, 1, 0.05);
+  padding: 1rem 1.2rem;
+  margin: 1.5rem 0;
+}
+
+[data-theme='dark'] .markdown blockquote {
+  background-color: rgba(255, 109, 1, 0.1);
+}
+
+/* Code block specific enhancements */
+.prism-code {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

@@ -1,0 +1,59 @@
+# Book Content API Contracts
+
+## Content Management API
+
+### GET /chapters
+- **Description**: Retrieve list of book chapters
+- **Response**:
+  - 200: Array of chapter objects with id, title, module, and status
+  - 500: Error response
+
+### GET /chapters/{id}
+- **Description**: Retrieve specific chapter content
+- **Response**:
+  - 200: Chapter content with markdown, tutorials, and visual aids
+  - 404: Chapter not found
+  - 500: Error response
+
+### GET /chapters/{id}/tutorials
+- **Description**: Retrieve tutorials for a specific chapter
+- **Response**:
+  - 200: Array of tutorial objects
+  - 404: Chapter not found
+  - 500: Error response
+
+## Validation API
+
+### POST /validate/build
+- **Description**: Validate Docusaurus build process
+- **Request Body**: Build configuration
+- **Response**:
+  - 200: Build successful with details
+  - 400: Validation errors
+  - 500: Build failed
+
+### POST /validate/tutorial
+- **Description**: Validate tutorial execution on target environment
+- **Request Body**: Tutorial ID and target environment
+- **Response**:
+  - 200: Tutorial validated successfully
+  - 400: Tutorial validation failed
+  - 500: Validation process error
+
+### POST /validate/links
+- **Description**: Validate all internal and external links
+- **Response**:
+  - 200: All links valid
+  - 400: Broken links found
+  - 500: Validation process error
+
+## Search API
+
+### GET /search
+- **Description**: Search across all book content
+- **Query Parameters**:
+  - q: Search query
+  - limit: Number of results (default 10)
+- **Response**:
+  - 200: Search results with relevance scores
+  - 500: Search error

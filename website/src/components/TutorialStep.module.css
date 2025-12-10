@@ -1,0 +1,33 @@
+.tutorialStep {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 2px solid #4285f4;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.tutorialStep h4 {
+  margin-top: 0;
+  color: #4285f4;
+  border-bottom: 1px solid #4285f4;
+  padding-bottom: 0.5rem;
+}
+
+.tutorialStep > p:first-of-type {
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.tutorialStep ul {
+  margin: 1rem 0;
+}
+
+.tutorialStep ul li {
+  margin: 0.5rem 0;
+}
+
+.tutorialStep > p:last-of-type {
+  font-style: italic;
+  color: #666;
+  margin-top: 1rem;
+}
